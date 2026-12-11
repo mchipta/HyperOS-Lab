@@ -1,69 +1,98 @@
-![HyperOS Mod Atlas by mchipta](atlas.svg)
+<p align="center"><img src="atlas.svg" width="760" alt="HyperOS Mod Atlas cover"></p>
 
-# HyperOS Mod Atlas
+# HyperOS Mod Atlas — module catalog
 
-Каталог модулей **mchipta** для HyperOS. Выбери модуль по задаче, открой его репозиторий или сразу перейди к релизу.
+Find a HyperOS mod by what it changes: the launcher, the lock screen, Settings or a physical button. Each project has its own setup and release.
 
-[Русский](#русский) · [English](#english) · **8 LSPosed APK · 1 Magisk ZIP · 1 шаблон**
+[![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Mod-Atlas?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Mod-Atlas/stargazers)
 
-## Русский
+[Module index](#module-index) · [Screenshots](#screenshots) · [Start here](#start-here)
 
-### Рабочий стол
+## Screenshots
 
-- **[App Library](https://github.com/mchipta/HyperOS-App-Library)** · Библиотека приложений за последней страницей, с категориями и поиском. [Release 1.0](https://github.com/mchipta/HyperOS-App-Library/releases/tag/v1.0)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mchipta/HyperOS-App-Library/main/categories.webp" width="220" alt="App Library">
+  <img src="https://raw.githubusercontent.com/mchipta/HyperOS-App-Library/main/search.webp" width="220" alt="App Library search">
+  <img src="https://raw.githubusercontent.com/mchipta/HyperOS-Settings-Layout/main/settings-home.webp" width="220" alt="Settings Layout">
+</p>
+<p align="center">App Library &nbsp;·&nbsp; App Library search &nbsp;·&nbsp; Settings Layout</p>
 
-- **[Dock Glass](https://github.com/mchipta/HyperOS-Dock-Glass)** · Стеклянный фон дока, который учитывает настройки лаунчера. [Release 1.0](https://github.com/mchipta/HyperOS-Dock-Glass/releases/tag/v1.0)
+## Module index
 
-- **[Jiggle](https://github.com/mchipta/HyperOS-Jiggle)** · Покачивание значков в режиме редактирования. [Release 1.0](https://github.com/mchipta/HyperOS-Jiggle/releases/tag/v1.0)
+**LSPosed · Launcher**
 
-- **[Recents](https://github.com/mchipta/HyperOS-Recents)** · Оформление штатных «Недавних» в стиле iOS. [Release 1.0](https://github.com/mchipta/HyperOS-Recents/releases/tag/v1.0)
+| Module | What it changes | Get it |
+| --- | --- | --- |
+| **[HyperOS App Library](https://github.com/mchipta/HyperOS-App-Library)** | iOS-style app drawer | [LSPosed APK](https://github.com/mchipta/HyperOS-App-Library/releases/latest) |
+| **[HyperOS Dock Glass](https://github.com/mchipta/HyperOS-Dock-Glass)** | glass background for the Home dock | [LSPosed APK](https://github.com/mchipta/HyperOS-Dock-Glass/releases/latest) |
+| **[HyperOS Jiggle](https://github.com/mchipta/HyperOS-Jiggle)** | icon animation for Home editing | [LSPosed APK](https://github.com/mchipta/HyperOS-Jiggle/releases/latest) |
+| **[HyperOS Recents](https://github.com/mchipta/HyperOS-Recents)** | iOS-style task switcher appearance | [LSPosed APK](https://github.com/mchipta/HyperOS-Recents/releases/latest) |
 
-### Система, настройки и виджеты
+**LSPosed · System & widgets**
 
-- **[Home Indicator](https://github.com/mchipta/HyperOS-Home-Indicator)** · Индикатор жестов в стиле iOS, который не висит постоянно. [Release 1.0](https://github.com/mchipta/HyperOS-Home-Indicator/releases/tag/v1.0)
+| Module | What it changes | Get it |
+| --- | --- | --- |
+| **[HyperOS Home Indicator](https://github.com/mchipta/HyperOS-Home-Indicator)** | gesture navigation bar styling | [LSPosed APK](https://github.com/mchipta/HyperOS-Home-Indicator/releases/latest) |
+| **[HyperOS Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring)** | lock-screen charging capsule | [LSPosed APK](https://github.com/mchipta/HyperOS-Charge-Ring/releases/latest) |
+| **[HyperOS Settings Layout](https://github.com/mchipta/HyperOS-Settings-Layout)** | iOS-style layout for Xiaomi Settings | [LSPosed APK](https://github.com/mchipta/HyperOS-Settings-Layout/releases/latest) |
+| **[Gallery Memories](https://github.com/mchipta/Gallery-Memories)** | rotating photo widget for Xiaomi Gallery | [LSPosed APK](https://github.com/mchipta/Gallery-Memories/releases/latest) |
 
-- **[Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring)** · Компактная капсула обычной и быстрой зарядки на экране блокировки. [Release 1.0](https://github.com/mchipta/HyperOS-Charge-Ring/releases/tag/v1.0)
+**Magisk**
 
-- **[Settings Layout](https://github.com/mchipta/HyperOS-Settings-Layout)** · Компоновка в стиле iOS с родными названиями и иконками Xiaomi. [Release 1.0](https://github.com/mchipta/HyperOS-Settings-Layout/releases/tag/v1.0)
+| Module | What it changes | Get it |
+| --- | --- | --- |
+| **[HyperOS Torch Hold](https://github.com/mchipta/HyperOS-Torch-Hold)** | flashlight toggle on Power hold | [Magisk ZIP](https://github.com/mchipta/HyperOS-Torch-Hold/releases/latest) |
 
-- **[Gallery Memories](https://github.com/mchipta/Gallery-Memories)** · Виджет «Воспоминания» с фото из папки или «Избранного» Галереи. [Release 1.0](https://github.com/mchipta/Gallery-Memories/releases/tag/v1.0)
+**Templates**
 
-### Magisk
+| Module | Details | Get it |
+| --- | --- | --- |
+| **[HyperOS System Sounds](https://github.com/mchipta/HyperOS-System-Sounds)** | Magisk sound replacement template | [Template](https://github.com/mchipta/HyperOS-System-Sounds/releases/latest) |
 
-- **[Torch Hold](https://github.com/mchipta/HyperOS-Torch-Hold)** · Штатный фонарик по удержанию кнопки питания. [Release 1.0](https://github.com/mchipta/HyperOS-Torch-Hold/releases/tag/v1.0)
+## Start here
 
-- **[System Sounds](https://github.com/mchipta/HyperOS-System-Sounds)** · Шаблон замены системных звуков. Без аудиофайлов и готового ZIP для установки. [Шаблон](https://github.com/mchipta/HyperOS-System-Sounds/releases/tag/v1.0)
+- **LSPosed APK:** install the APK as an app, enable it in LSPosed and select only the target listed in that project’s README. Follow its restart instructions.
+- **Magisk ZIP:** install through Magisk → Modules → Install from storage, then reboot. Do not install an APK through Magisk.
+- **Template:** the System Sounds release is a guide and empty template, not an installable sound pack.
 
-**Перед установкой:** открой README выбранного проекта и проверь требования к прошивке. APK и ZIP лежат в Assets соответствующего релиза. Здесь файлы не дублируются.
+Most projects target the Redmi Note 14 Pro 4G on HyperOS Global 4.0.2.0. Check the module’s exact launcher or system requirements before installing. The catalog has no APK of its own.
 
----
+<details>
+<summary><strong>Русская версия</strong></summary>
 
-## English
+Каталог модулей для HyperOS. В каждом репозитории есть порядок установки, область LSPosed (где нужна), совместимость и откат.
 
-### Launcher
+**LSPosed · Launcher**
 
-- **[App Library](https://github.com/mchipta/HyperOS-App-Library)** · An app library with categories and search, one swipe past the last page. [Release 1.0](https://github.com/mchipta/HyperOS-App-Library/releases/tag/v1.0)
+| Модуль | Что меняет | Файл |
+| --- | --- | --- |
+| **[HyperOS App Library](https://github.com/mchipta/HyperOS-App-Library)** | Библиотека приложений в стиле iOS | [LSPosed APK](https://github.com/mchipta/HyperOS-App-Library/releases/latest) |
+| **[HyperOS Dock Glass](https://github.com/mchipta/HyperOS-Dock-Glass)** | Стеклянный фон дока | [LSPosed APK](https://github.com/mchipta/HyperOS-Dock-Glass/releases/latest) |
+| **[HyperOS Jiggle](https://github.com/mchipta/HyperOS-Jiggle)** | Анимация значков в режиме редактирования | [LSPosed APK](https://github.com/mchipta/HyperOS-Jiggle/releases/latest) |
+| **[HyperOS Recents](https://github.com/mchipta/HyperOS-Recents)** | Оформление недавних приложений | [LSPosed APK](https://github.com/mchipta/HyperOS-Recents/releases/latest) |
 
-- **[Dock Glass](https://github.com/mchipta/HyperOS-Dock-Glass)** · A glass dock background that follows launcher settings. [Release 1.0](https://github.com/mchipta/HyperOS-Dock-Glass/releases/tag/v1.0)
+**LSPosed · System & widgets**
 
-- **[Jiggle](https://github.com/mchipta/HyperOS-Jiggle)** · A subtle icon wiggle while editing the home screen. [Release 1.0](https://github.com/mchipta/HyperOS-Jiggle/releases/tag/v1.0)
+| Модуль | Что меняет | Файл |
+| --- | --- | --- |
+| **[HyperOS Home Indicator](https://github.com/mchipta/HyperOS-Home-Indicator)** | Оформление полоски навигации | [LSPosed APK](https://github.com/mchipta/HyperOS-Home-Indicator/releases/latest) |
+| **[HyperOS Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring)** | Капсула зарядки на экране блокировки | [LSPosed APK](https://github.com/mchipta/HyperOS-Charge-Ring/releases/latest) |
+| **[HyperOS Settings Layout](https://github.com/mchipta/HyperOS-Settings-Layout)** | Компоновка настроек в стиле iOS | [LSPosed APK](https://github.com/mchipta/HyperOS-Settings-Layout/releases/latest) |
+| **[Gallery Memories](https://github.com/mchipta/Gallery-Memories)** | Фотовиджет «Воспоминания» для Галереи Xiaomi | [LSPosed APK](https://github.com/mchipta/Gallery-Memories/releases/latest) |
 
-- **[Recents](https://github.com/mchipta/HyperOS-Recents)** · An iOS-inspired look for the stock Recents screen. [Release 1.0](https://github.com/mchipta/HyperOS-Recents/releases/tag/v1.0)
+**Magisk**
 
-### System, Settings and widgets
+| Модуль | Что меняет | Файл |
+| --- | --- | --- |
+| **[HyperOS Torch Hold](https://github.com/mchipta/HyperOS-Torch-Hold)** | Фонарик по удержанию кнопки питания | [Magisk ZIP](https://github.com/mchipta/HyperOS-Torch-Hold/releases/latest) |
 
-- **[Home Indicator](https://github.com/mchipta/HyperOS-Home-Indicator)** · An iOS-inspired navigation indicator that gets out of the way. [Release 1.0](https://github.com/mchipta/HyperOS-Home-Indicator/releases/tag/v1.0)
+**Templates**
 
-- **[Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring)** · A compact lock-screen capsule for normal and fast charging. [Release 1.0](https://github.com/mchipta/HyperOS-Charge-Ring/releases/tag/v1.0)
+| Module | Details | Get it |
+| --- | --- | --- |
+| **[HyperOS System Sounds](https://github.com/mchipta/HyperOS-System-Sounds)** | Шаблон замены системных звуков для Magisk | [Шаблон](https://github.com/mchipta/HyperOS-System-Sounds/releases/latest) |
 
-- **[Settings Layout](https://github.com/mchipta/HyperOS-Settings-Layout)** · An iOS-style Settings layout with Xiaomi’s own names and icons. [Release 1.0](https://github.com/mchipta/HyperOS-Settings-Layout/releases/tag/v1.0)
+**С чего начать.** APK устанавливается как приложение, затем модуль нужно включить в LSPosed и выбрать указанный пакет. ZIP устанавливается через Magisk → Модули → Установить из хранилища. Пустой шаблон System Sounds не устанавливай. Сам каталог не требует установки.
 
-- **[Gallery Memories](https://github.com/mchipta/Gallery-Memories)** · A rotating Xiaomi Gallery widget for a folder or Gallery Favorites. [Release 1.0](https://github.com/mchipta/Gallery-Memories/releases/tag/v1.0)
+</details>
 
-### Magisk
-
-- **[Torch Hold](https://github.com/mchipta/HyperOS-Torch-Hold)** · Toggle Xiaomi’s stock flashlight by holding the power button. [Release 1.0](https://github.com/mchipta/HyperOS-Torch-Hold/releases/tag/v1.0)
-
-- **[System Sounds](https://github.com/mchipta/HyperOS-System-Sounds)** · A system-sound replacement template. No audio or flashable ZIP included. [Template](https://github.com/mchipta/HyperOS-System-Sounds/releases/tag/v1.0)
-
-**Before installing:** check the project README for ROM and setup requirements. APK and ZIP files live in the project’s release assets, not in this catalog.

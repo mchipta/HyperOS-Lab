@@ -1,6 +1,10 @@
+# HyperOS Mod Atlas — module catalog
+
+**[English](#english) · [Русская версия](#русская-версия)**
+
 <p align="center"><img src="atlas.svg" width="680" alt="HyperOS Mod Atlas cover"></p>
 
-# HyperOS Mod Atlas — module catalog
+## English
 
 Find a mod, check its requirements, or open its release. The catalog itself has nothing to install.
 
@@ -36,8 +40,9 @@ Find a mod, check its requirements, or open its release. The catalog itself has 
 - **Magisk:** install the ZIP from **Modules → Install from storage** and reboot.
 - Check the exact ROM and launcher version in the module README. The System Sounds template contains no audio and is not ready to install.
 
-<details>
-<summary><strong>Русская версия</strong></summary>
+---
+
+## Русская версия
 
 Нажми на название модуля для инструкции или на APK / ZIP, чтобы перейти к релизу.
 
@@ -65,4 +70,3 @@ Find a mod, check its requirements, or open its release. The catalog itself has 
 
 **Перед установкой:** для LSPosed установи APK и отметь нужный пакет; для Magisk установи ZIP через «Модули → Установить из хранилища». У каждого модуля своя совместимость. Не прошивай пустой шаблон звуков.
 
-</details>

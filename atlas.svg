@@ -26,7 +26,7 @@
 <text x="96" y="87" font-size="17" letter-spacing="3.5" fill="#b7c3fb">MCHIPTA · PROJECT INDEX</text>
 <text x="69" y="218" font-size="76" font-weight="700" letter-spacing="-2" fill="#f3f5ff">HyperOS Mod Atlas</text>
 <path d="M74 254h657" stroke="#a9b5ed" stroke-opacity=".31"/>
-<text x="75" y="298" font-size="20" letter-spacing="2.1" fill="#b4c1df">10 PROJECTS  /  LSPOSED &amp; MAGISK</text>
-<text x="75" y="344" font-size="16" letter-spacing="1.4" fill="#8597bc">LAUNCHER  ·  SYSTEM UI  ·  WIDGETS  ·  MAGISK</text>
+<text x="75" y="298" font-size="20" letter-spacing="2.1" fill="#b4c1df">LSPOSED &amp; MAGISK</text>
+<text x="75" y="344" font-size="16" letter-spacing="1.4" fill="#8597bc">LAUNCHER  ·  SYSTEM UI  ·  WIDGETS</text>
 </g>
 </svg>

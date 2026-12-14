@@ -14,19 +14,14 @@ Choose a module to see its installation instructions and downloads.
 
 ## Module index
 
+### LSPosed · All-in-one
+
+- **[HyperOS Lab for Android](https://github.com/mchipta/HyperOS-Lab-Android)** · Eight modules in one APK, with iPhone-style Home, gesture bar, Settings, photo widgets and system effects. [Release](https://github.com/mchipta/HyperOS-Lab-Android/releases/tag/v1.0-beta.17)
+
 ### LSPosed · Launcher
 
-- **[HyperOS App Library](https://github.com/mchipta/HyperOS-App-Library)** · iOS-style app drawer. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
-- **[HyperOS Dock Glass](https://github.com/mchipta/HyperOS-Dock-Glass)** · Glass background for the dock. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
 - **[HyperOS Jiggle](https://github.com/mchipta/HyperOS-Jiggle)** · Icon animation while editing Home. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
 - **[HyperOS Recents](https://github.com/mchipta/HyperOS-Recents)** · iOS-style task switcher appearance. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
-
-### LSPosed · System & widgets
-
-- **[HyperOS Home Indicator](https://github.com/mchipta/HyperOS-Home-Indicator)** · Gesture bar styling. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
-- **[HyperOS Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring)** · Lock-screen charging capsule. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
-- **[HyperOS Settings Layout](https://github.com/mchipta/HyperOS-Settings-Layout)** · iOS-style layout for Xiaomi Settings. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
-- **[Gallery Memories](https://github.com/mchipta/Gallery-Memories)** · Rotating photo widget for Xiaomi Gallery. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
 
 ### Magisk
 
@@ -48,19 +43,14 @@ Choose a module to see its installation instructions and downloads.
 
 Открой карточку модуля, чтобы посмотреть инструкцию и ссылки на скачивание.
 
+**LSPosed · Единое приложение**
+
+- **[HyperOS Lab для Android](https://github.com/mchipta/HyperOS-Lab-Android)** · Восемь модулей в одном APK: рабочий стол, полоска жестов и настройки в стиле iPhone, фотовиджет и системные эффекты. [Релиз](https://github.com/mchipta/HyperOS-Lab-Android/releases/tag/v1.0-beta.17)
+
 **LSPosed · Launcher**
 
-- **[HyperOS App Library](https://github.com/mchipta/HyperOS-App-Library)** · Библиотека приложений в стиле iOS. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
-- **[HyperOS Dock Glass](https://github.com/mchipta/HyperOS-Dock-Glass)** · Стеклянный фон дока. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
 - **[HyperOS Jiggle](https://github.com/mchipta/HyperOS-Jiggle)** · Покачивание значков при редактировании. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
 - **[HyperOS Recents](https://github.com/mchipta/HyperOS-Recents)** · Оформление недавних приложений. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
-
-**LSPosed · System & widgets**
-
-- **[HyperOS Home Indicator](https://github.com/mchipta/HyperOS-Home-Indicator)** · Оформление полоски жестов. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
-- **[HyperOS Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring)** · Капсула зарядки. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
-- **[HyperOS Settings Layout](https://github.com/mchipta/HyperOS-Settings-Layout)** · Компоновка настроек Xiaomi в стиле iOS. [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
-- **[Gallery Memories](https://github.com/mchipta/Gallery-Memories)** · Фотовиджет «Воспоминания». [Standard APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13#assets)
 
 **Magisk**
 

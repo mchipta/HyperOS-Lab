@@ -16,7 +16,7 @@ Choose a module to see its installation instructions and downloads.
 
 ### LSPosed · All-in-one
 
-- **[HyperOS Lab for Android](https://github.com/mchipta/HyperOS-Lab-Android)** · iPhone-style App Library, gesture indicator and Settings layout, a glass dock, Memories photo widget, charging capsule and system blur. [Release](https://github.com/mchipta/HyperOS-Lab-Android/releases/tag/v1.0-beta.17)
+- **[HyperOS Lab for Android](https://github.com/mchipta/HyperOS-Lab-Android)** · iPhone-style App Library, gesture indicator and Settings layout, a glass dock, Memories photo widget, charging capsule and system blur. [Latest release](https://github.com/mchipta/HyperOS-Lab-Android/releases/latest)
 
 ### LSPosed · Launcher
 
@@ -45,7 +45,7 @@ Choose a module to see its installation instructions and downloads.
 
 **LSPosed · Единое приложение**
 
-- **[HyperOS Lab для Android](https://github.com/mchipta/HyperOS-Lab-Android)** · Библиотека приложений, полоска жестов и настройки в стиле iPhone, стеклянный док, фотовиджет «Воспоминания», капсула зарядки и размытие. [Релиз](https://github.com/mchipta/HyperOS-Lab-Android/releases/tag/v1.0-beta.17)
+- **[HyperOS Lab для Android](https://github.com/mchipta/HyperOS-Lab-Android)** · Библиотека приложений, полоска жестов и настройки в стиле iPhone, стеклянный док, фотовиджет «Воспоминания», капсула зарядки и размытие. [Последний релиз](https://github.com/mchipta/HyperOS-Lab-Android/releases/latest)
 
 **LSPosed · Launcher**
 
